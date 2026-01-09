@@ -1,0 +1,5 @@
+{
+  "name": "FinTrack Pro",
+  "description": "A mobile-first, high-performance financial dashboard visualizing rent and general transaction history with immediate insight into totals and trends.",
+  "requestFramePermissions": []
+}
